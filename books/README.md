@@ -65,6 +65,25 @@ Every new title page is built **STAGED first** and flips live only at Julie's wo
   title prefix, point its links at /books/, add the URL to sitemap.xml, add
   public links (catalogue index, homepage, cross-sell strips), then request
   indexing in Search Console.
+- **INTERNAL-DATA STRIP (hard rule, Julie, Dec 31, 2026):** staged pages carry
+  internal marketing data because they are Julie's review surface — that data
+  must be REMOVED before a page flips live; the public never sees marketing
+  plans. Flip = strip strategy rationale, list-building language, launch-plan
+  notes, working-cover / missing-item notes, and anything not-yet-public, then
+  re-read the public page end to end for internal data before calling the flip
+  done. Reader-facing versions of the facts are fine; the strategy framing is
+  not. Known internal data currently on staged pages (strip or rewrite at
+  flip):
+  - The Metal Dragon: "the reader magnet that builds the Paris Letters list";
+    "The Metal Dragon is free because it has a job: to hand Book 1 a waiting
+    audience"; "Working cover — final polish before launch"; "The Paris
+    Letters signup opens here at launch" (placeholder note).
+  - Bella's Treasure Journal: the "private access while distribution is set
+    up — the public buy link will land on this page" availability note
+    (replace with the real buy link or a reader-facing line).
+  - Bodo: the "New edition in preparation" panel and "signup opens here with
+    the new edition" note (replace with the edition's real cover, ISBN, date,
+    and buy links when they exist).
 
 Current state (Dec 31, 2026): all six title pages + the catalogue index are
 STAGED, awaiting Julie's review — /staging/books/ on bighookmedia.com.
