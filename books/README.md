@@ -45,7 +45,6 @@ as the template.
 | The Metal Dragon (J. A. Vizjerei) | the-metal-dragon | **Feb 14, 2027 launch** | Girl In Paris imprint; themetaldragon.com redirects here |
 | Brand Like A Girl (Julie M. Adams) | brand-like-a-girl | — | Also has brandlikeagirl.com |
 | Escaping The Tooltrap (Julie M. Adams) | escaping-the-tooltrap | — | Also has thetooltrap.com |
-| Bodo: The Tale of the Woodcarver's Dog (M. D. Adams & L. E. Adams) | bodo | New Little Red Hat edition | Cover pending; new ISBN |
 | Bella The Staging Bee (Lilly Adams) | bella-the-staging-bee | — | Little Red Hat Books; bellathestagingbee.com |
 
 ## Staged-first workflow (Julie's rule, Dec 31, 2026)
@@ -86,9 +85,6 @@ Every new title page is built **STAGED first** and flips live only at Julie's wo
   - Bella's Treasure Journal: the "private access while distribution is set
     up — the public buy link will land on this page" availability note
     (replace with the real buy link or a reader-facing line).
-  - Bodo: the "New edition in preparation" panel and "signup opens here with
-    the new edition" note (replace with the edition's real cover, ISBN, date,
-    and buy links when they exist).
 
-Current state (Dec 31, 2026): all six title pages + the catalogue index are
+Current state (Dec 31, 2026): all five title pages + the catalogue index are
 STAGED, awaiting Julie's review — /staging/books/ on bighookmedia.com.
