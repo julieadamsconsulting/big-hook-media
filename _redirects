@@ -1,0 +1,12 @@
+# Staged-gate shield (Dec 31, 2026): the /books/ title files below exist in the
+# repo from a push that executed after its cancellation, but the titles are
+# STAGED, not live. Force 404 on the public page paths until each title flips
+# (flip = remove that title's line here + move its page out of /staging/).
+# Cover images under /books/<slug>/cover.jpg are deliberately NOT matched.
+/books/ /404.html 404!
+/books/brand-like-a-girl/ /404.html 404!
+/books/escaping-the-tooltrap/ /404.html 404!
+/books/bodo/ /404.html 404!
+/books/bella-the-staging-bee/ /404.html 404!
+/books/bellas-treasure-journal/ /404.html 404!
+/books/the-metal-dragon/ /404.html 404!
