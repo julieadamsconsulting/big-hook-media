@@ -47,3 +47,24 @@ as the template.
 | Escaping The Tooltrap (Julie M. Adams) | escaping-the-tooltrap | — | Also has thetooltrap.com |
 | Bodo: The Tale of the Woodcarver's Dog (M. D. Adams & L. E. Adams) | bodo | New Little Red Hat edition | Cover pending; new ISBN |
 | Bella The Staging Bee (Lilly Adams) | bella-the-staging-bee | — | Little Red Hat Books; bellathestagingbee.com |
+
+## Staged-first workflow (Julie's rule, Dec 31, 2026)
+
+Every new title page is built **STAGED first** and flips live only at Julie's word:
+
+- Staged pages live under **/staging/books/<slug>/** (staged catalogue index at
+  /staging/books/). Julie reviews them there.
+- A staged page carries an unmissable red **"STAGED — NOT LIVE"** banner pinned
+  to the top, a `[STAGED]` prefix in its browser tab title, and
+  `noindex, nofollow`. It is NOT in the sitemap, NOT linked from the public
+  site, and /staging/ is disallowed in robots.txt.
+- Cover image files live at their final /books/<slug>/cover.jpg paths from the
+  start (unlinked, unindexed) so a flip never has to move binaries.
+- **Flip procedure** (at Julie's word, per title): move the page from
+  staging/books/<slug>/ to books/<slug>/, strip the banner + noindex + [STAGED]
+  title prefix, point its links at /books/, add the URL to sitemap.xml, add
+  public links (catalogue index, homepage, cross-sell strips), then request
+  indexing in Search Console.
+
+Current state (Dec 31, 2026): all six title pages + the catalogue index are
+STAGED, awaiting Julie's review — /staging/books/ on bighookmedia.com.
