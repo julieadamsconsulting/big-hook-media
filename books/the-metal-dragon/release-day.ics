@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Big Hook Media//Books//EN
+BEGIN:VEVENT
+UID:the-metal-dragon-release-20270214@bighookmedia.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:The Metal Dragon by J. A. Vizjerei — release day
+DESCRIPTION:Free eBook release. A Girl In Paris prequel novella, published by Big Hook Media. https://bighookmedia.com/books/the-metal-dragon/
+END:VEVENT
+END:VCALENDAR
