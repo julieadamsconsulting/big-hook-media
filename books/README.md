@@ -64,7 +64,12 @@ Every new title page is built **STAGED first** and flips live only at Julie's wo
   staging/books/<slug>/ to books/<slug>/, strip the banner + noindex + [STAGED]
   title prefix, point its links at /books/, add the URL to sitemap.xml, add
   public links (catalogue index, homepage, cross-sell strips), then request
-  indexing in Search Console.
+  indexing in Search Console. (Dec 31, 2026 note: stray live-worded copies of
+  the pages sit at the public books/<slug>/ paths behind a force-404 shield in
+  the repo-root _redirects file, left over from a push that executed after its
+  cancellation. Julie's decision: leave them shielded; each flip overwrites its
+  stray copy when the page moves in, and the flip must also delete that title's
+  line from _redirects or the shield will keep 404ing the live page.)
 - **INTERNAL-DATA STRIP (hard rule, Julie, Dec 31, 2026):** staged pages carry
   internal marketing data because they are Julie's review surface — that data
   must be REMOVED before a page flips live; the public never sees marketing
