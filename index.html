@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%AA%9D%3C/text%3E%3C/svg%3E" />
+<title>Big Hook Media — Independent Publisher</title>
+<meta name="description" content="Big Hook Media is an independent publishing house founded by Julie M. Adams — home to Brand Like A Girl and Escaping The Tooltrap, and to the imprints Little Red Hat Books, Girl In Paris, and SEVEN HATS®." />
+<link rel="canonical" href="https://bighookmedia.com/" />
+<meta property="og:url" content="https://bighookmedia.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Big Hook Media — Independent Publisher" />
+<meta property="og:description" content="An independent publishing house founded by Julie M. Adams. Home to Brand Like A Girl, Escaping The Tooltrap, and the imprints Little Red Hat Books, Girl In Paris, and SEVEN HATS®." />
+<meta property="og:image" content="https://bighookmedia.com/images/escaping-the-tooltrap-cover.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#faf6ef;
+    --paper-2:#f3ecdf;
+    --panel:#fffdf8;
+    --ink:#211d18;
+    --muted:#5c554b;
+    --faint:#8a8175;
+    --line:#e2d9c8;
+    --red:#c1272d;
+    --red-deep:#8f1d22;
+    --gold:#b97f14;
+    --radius:14px;
+    --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Libre Franklin", system-ui, -apple-system, Segoe UI, sans-serif;
+    font-size:17px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Source Serif 4", Georgia, serif;line-height:1.15;margin:0}
+  .eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+
+  /* ---------- Header ---------- */
+  header{border-bottom:1px solid var(--line);background:var(--paper)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+  .wordmark{font-family:"Source Serif 4", Georgia, serif;font-weight:700;font-size:1.45rem;letter-spacing:.01em;text-decoration:none}
+  .wordmark .hook{color:var(--red)}
+  nav{display:flex;gap:26px;font-size:.95rem;font-weight:600}
+  nav a{text-decoration:none;color:var(--muted)}
+  nav a:hover{color:var(--red)}
+  @media (max-width:640px){nav{display:none}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:72px 0 56px;text-align:center}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.2rem);font-weight:700}
+  .hero h1 .hook{color:var(--red)}
+  .hero .tagline{font-family:"Source Serif 4", Georgia, serif;font-style:italic;font-size:clamp(1.15rem,2.4vw,1.4rem);color:var(--muted);margin:18px auto 0;max-width:640px}
+  .hero .sub{margin:22px auto 0;max-width:680px;color:var(--muted)}
+
+  /* ---------- Shelves ---------- */
+  section{padding:52px 0}
+  .shelf-head{text-align:center;margin-bottom:38px}
+  .shelf-head h2{font-size:clamp(1.8rem,3.6vw,2.4rem);margin-top:10px}
+  .shelf-head p{color:var(--muted);max-width:620px;margin:12px auto 0}
+  .books{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media (max-width:760px){.books{grid-template-columns:1fr}}
+  .book{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;gap:24px;align-items:flex-start}
+  @media (max-width:480px){.book{flex-direction:column;align-items:center;text-align:center}}
+  .book img{width:150px;flex:none;border-radius:6px;box-shadow:0 10px 30px rgba(33,29,24,.18)}
+  .book h3{font-size:1.45rem;margin-bottom:4px}
+  .book .byline{font-size:.9rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);margin-bottom:10px}
+  .book p{color:var(--muted);margin:0 0 16px;font-size:.98rem}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  @media (max-width:480px){.btns{justify-content:center}}
+  .btn{display:inline-block;padding:10px 18px;border-radius:999px;font-weight:700;font-size:.92rem;text-decoration:none;border:1px solid var(--red)}
+  .btn-primary{background:var(--red);color:#fff}
+  .btn-primary:hover{background:var(--red-deep)}
+  .btn-ghost{color:var(--red);background:transparent}
+  .btn-ghost:hover{background:var(--paper-2)}
+
+  /* ---------- Imprints ---------- */
+  .imprints{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .imprint-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  @media (max-width:860px){.imprint-grid{grid-template-columns:1fr}}
+  .imprint{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+  .imprint h3{font-size:1.35rem;margin:8px 0 10px}
+  .imprint .kind{font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .imprint p{color:var(--muted);font-size:.97rem;margin:0 0 12px}
+  .imprint ul{margin:0;padding-left:18px;color:var(--muted);font-size:.97rem}
+  .imprint li{margin-bottom:6px}
+  .imprint a{color:var(--red);font-weight:600;text-decoration:none}
+  .imprint a:hover{text-decoration:underline;text-underline-offset:3px}
+  .soon{font-style:italic;color:var(--faint)}
+
+  /* ---------- About ---------- */
+  .about-inner{max-width:720px;margin:0 auto;text-align:center}
+  .about-inner h2{font-size:clamp(1.8rem,3.6vw,2.4rem);margin:10px 0 16px}
+  .about-inner p{color:var(--muted)}
+  .about-inner a{color:var(--red);font-weight:600;text-decoration:none}
+  .about-inner a:hover{text-decoration:underline;text-underline-offset:3px}
+
+  /* ---------- Footer ---------- */
+  footer{border-top:1px solid var(--line);padding:30px 0 38px;background:var(--paper)}
+  .footer-inner{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between;color:var(--muted);font-size:.92rem}
+  footer a{color:var(--muted);text-decoration:none}
+  footer a:hover{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+  .footer-links{display:flex;flex-wrap:wrap;gap:8px 22px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <a class="wordmark" href="/">Big <span class="hook">Hook</span> Media</a>
+    <nav>
+      <a href="#books">Books</a>
+      <a href="#imprints">Imprints</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero wrap">
+  <p class="eyebrow">Independent Publisher · Battle Ground, Washington</p>
+  <h1>Big <span class="hook">Hook</span> Media</h1>
+  <p class="tagline">Stories and strategies with a hook — books that catch readers and don't let go.</p>
+  <p class="sub">Big Hook Media is the publishing house founded by author Julie M. Adams. It's home to her nonfiction, and to three imprints: <strong>Little Red Hat Books</strong> for young readers, <strong>Girl In Paris</strong> for romance, and <strong>SEVEN HATS®</strong> for business.</p>
+</div>
+
+<section id="books">
+  <div class="wrap">
+    <div class="shelf-head">
+      <p class="eyebrow">The Books</p>
+      <h2>From Big Hook Media</h2>
+    </div>
+    <div class="books">
+      <article class="book">
+        <img src="/images/brand-like-a-girl-cover.jpg" alt="Brand Like A Girl — book cover" width="150" />
+        <div>
+          <h3>Brand Like A Girl</h3>
+          <p class="byline">Julie M. Adams · December 2024</p>
+          <p><em>Setting the Stage for Success.</em> A branding field guide for women building businesses on their own terms — because modern branding starts with thinking (and branding) like a girl.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0DR9J4MKT" target="_blank" rel="noopener">Buy on Amazon</a>
+            <a class="btn btn-ghost" href="https://brandlikeagirl.com" target="_blank" rel="noopener">Visit the book site</a>
+          </div>
+        </div>
+      </article>
+      <article class="book">
+        <img src="/images/escaping-the-tooltrap-cover.jpg" alt="Escaping The Tooltrap — book cover" width="150" />
+        <div>
+          <h3>Escaping The Tooltrap</h3>
+          <p class="byline">Julie M. Adams · October 2026</p>
+          <p>The martech stack audit book: how to find the overlap, the shelfware, and the gaps in your marketing technology — and escape the tool trap with the ESCAPE Method™.</p>
+          <div class="btns">
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0HFC3XSZV" target="_blank" rel="noopener">Buy on Amazon</a>
+            <a class="btn btn-ghost" href="https://thetooltrap.com" target="_blank" rel="noopener">Visit the book site</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="imprints" class="imprints">
+  <div class="wrap">
+    <div class="shelf-head">
+      <p class="eyebrow">Our Imprints</p>
+      <h2>Three hats, one house</h2>
+      <p>Every Big Hook Media book wears one of three hats — each imprint is a promise about what's inside.</p>
+    </div>
+    <div class="imprint-grid">
+      <article class="imprint">
+        <p class="kind">Children's Books</p>
+        <h3>Little Red Hat Books</h3>
+        <p>Picture books and middle-grade stories — wonder first, lessons tucked in like treasure.</p>
+        <ul>
+          <li><em>Bodo: The Tale of the Woodcarver's Dog</em> — M. D. Adams &amp; L. E. Adams <span class="soon">(new edition in preparation)</span></li>
+          <li><em>Bella The Staging Bee</em> — Lilly Adams · <a href="https://bellathestagingbee.com" target="_blank" rel="noopener">bellathestagingbee.com</a></li>
+        </ul>
+      </article>
+      <article class="imprint">
+        <p class="kind">Romance</p>
+        <h3>Girl In Paris</h3>
+        <p>Romance with banter, longing, and happy endings earned the hard way.</p>
+        <ul>
+          <li><em>The Metal Dragon</em> — J. A. Vizjerei <span class="soon">(coming soon)</span></li>
+        </ul>
+      </article>
+      <article class="imprint">
+        <p class="kind">Business</p>
+        <h3>SEVEN HATS®</h3>
+        <p>Books and tools for marketers escaping the tool trap — the ESCAPE Method™ in print and in practice.</p>
+        <ul>
+          <li><em>Escaping The Tooltrap</em> — Julie M. Adams</li>
+          <li><a href="https://sevenhats.com" target="_blank" rel="noopener">sevenhats.com</a> · <a href="https://shop.sevenhats.com" target="_blank" rel="noopener">the shop</a></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-inner">
+    <p class="eyebrow">About the Publisher</p>
+    <h2>Julie M. Adams</h2>
+    <p>Julie M. Adams is a marketing technology auditor and the author of <em>Brand Like A Girl</em> and <em>Escaping The Tooltrap</em>. She founded Big Hook Media to publish her own books — and the books her family writes — under one roof. Her consulting and speaking live at <a href="https://julie-adams.com" target="_blank" rel="noopener">julie-adams.com</a>; her author page is on <a href="https://www.amazon.com/author/juliemadams" target="_blank" rel="noopener">Amazon</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 Big Hook Media · Battle Ground, Washington</span>
+    <div class="footer-links">
+      <a href="https://julie-adams.com" target="_blank" rel="noopener">julie-adams.com</a>
+      <a href="https://sevenhats.com" target="_blank" rel="noopener">sevenhats.com</a>
+      <a href="https://brandlikeagirl.com" target="_blank" rel="noopener">brandlikeagirl.com</a>
+      <a href="https://thetooltrap.com" target="_blank" rel="noopener">thetooltrap.com</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
